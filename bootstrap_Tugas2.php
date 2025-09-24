@@ -13,10 +13,10 @@ $buah = ["Apel", "Jeruk", "Mangga"];
             transition: background-color 0.3s;
         }
         .card-buah:hover {
-            background-color: #d4edda; /* hijau muda */
+            background-color: #d4edda; 
         }
         .card-jeruk:hover {
-            background-color: #fff3cd; /* kuning muda */
+            background-color: #fff3cd; 
         }
     </style>
 </head>
@@ -49,4 +49,5 @@ $buah = ["Apel", "Jeruk", "Mangga"];
 
 </body>
 </html>
+
 
