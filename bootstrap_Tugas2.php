@@ -28,26 +28,35 @@ $buah = ["Apel", "Jeruk", "Mangga"];
         <?php
         foreach ($buah as $nama) {
             if ($nama === "Jeruk") {
-                $kelas = "card-buah card-jeruk";
-                $judul = "Buah Spesial";
-            } else {
-                $kelas = "card-buah";
-                $judul = "Buah Segar";
-            }
-            ?>
-            <div class="col-md-4 mb-3">
-                <div class="card <?php echo $kelas; ?>">
-                    <div class="card-body">
-                        <h5 class="card-title"><?php echo $judul; ?></h5>
-                        <p class="card-text">Nama buah: <b><?php echo $nama; ?></b></p>
+                echo '
+                <div class="col-md-4 mb-3">
+                    <div class="card card-buah card-jeruk">
+                        <div class="card-body">
+                            <h5 class="card-title">Buah Spesial</h5>
+                            <p class="card-text">Nama buah: <b>'.$nama.'</b></p>
+                        </div>
                     </div>
                 </div>
-            </div>
-        <?php } ?>
+                ';
+            } else {
+                echo '
+                <div class="col-md-4 mb-3">
+                    <div class="card card-buah">
+                        <div class="card-body">
+                            <h5 class="card-title">Buah Segar</h5>
+                            <p class="card-text">Nama buah: <b>'.$nama.'</b></p>
+                        </div>
+                    </div>
+                </div>
+                ';
+            }
+        }
+        ?>
     </div>
 </div>
 
 </body>
 </html>
+
 
 
